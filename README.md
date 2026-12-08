@@ -1,0 +1,1 @@
+# obsidian-ocr-screenshot-search
